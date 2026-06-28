@@ -1,0 +1,6 @@
+# No external dependencies required.
+# This project uses only Python standard library modules:
+#   - re       (regex pattern matching)
+#   - math     (entropy calculation)
+#   - getpass  (secure password input)
+#   - unittest (testing)
