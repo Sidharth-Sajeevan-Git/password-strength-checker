@@ -97,8 +97,4 @@ password-strength-checker/
 
 ## Author
 
-Built by [Your Name] as part of an internship project.
-
-## License
-
-MIT
+Built by Sidharth S Sajeevan 
